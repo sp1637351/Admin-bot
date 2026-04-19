@@ -1,0 +1,14 @@
+pyTelegramBotAPI
+Flask
+telethon
+pyrogram
+tgcrypto
+python-telegram-bot
+requests
+aiohttp
+beautifulsoup4
+pymongo
+python-dotenv
+Pillow
+yt-dlp
+gunicorn
